@@ -9,7 +9,9 @@ isolation, Policy, Audit, Ledger, Escrow, security, deploy) that the AI must not
 **Status (1 Dec 2026):**
 - Architecture: **ratified**.
 - `silokit/contracts`: **0.2.0** draft, git-initialised, 464 tests passing.
-- PHP SDK: `module-core-contracts` in progress (conforms to contracts 0.2.0); `module-core` next.
+- PHP SDK: one repository per package (D27). `module-core-contracts` conforms to contracts 0.2.0;
+  `module-core` has the Policy engine, Authorizer, Module Registry and facade. Database-backed parts
+  are next.
 - Next milestone: **Developer Foundation v1** (Gates 1 + 2).
 - No real money.
 
@@ -53,6 +55,8 @@ requires a documented amendment and BDFL approval.
 | Repository | Contents |
 | --- | --- |
 | [Silokit/contracts](https://github.com/Silokit/contracts) | OpenAPI, schemas, events, state machines, conformance (build step 1; 0.2.0) |
+| [Silokit/module-core-contracts](https://github.com/Silokit/module-core-contracts) | PHP contracts package (build step 2a) |
+| [Silokit/module-core](https://github.com/Silokit/module-core) | PHP Core: facade, Module Registry, Policy (build step 2b) |
 | [Silokit/docs](https://github.com/Silokit/docs) | This documentation (build step 13; architecture docs published early) |
 
 For agents: read [AGENTS.md](AGENTS.md) and [SKILL.md](SKILL.md).
