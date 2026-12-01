@@ -9,9 +9,9 @@ isolation, Policy, Audit, Ledger, Escrow, security, deploy) that the AI must not
 **Status (1 Dec 2026):**
 - Architecture: **ratified**.
 - `silokit/contracts`: **0.2.0** draft, git-initialised, 464 tests passing.
-- PHP SDK: one repository per package (D27). `module-core-contracts` conforms to contracts 0.2.0;
-  `module-core` has the Policy engine, Authorizer, Module Registry and facade. Database-backed parts
-  are next.
+- PHP SDK: one repository per package (D27). `module-core-contracts` conforms to contracts 0.2.0.
+  `module-core` covers Gate 1 logic (isolation, Policy, audit, idempotency, outbox and events,
+  lifecycle, restore); its PostgreSQL code is written but not yet run against a database.
 - Next milestone: **Developer Foundation v1** (Gates 1 + 2).
 - No real money.
 
