@@ -1,0 +1,58 @@
+# SiloKit documentation
+
+*Vibe it. Silo keeps it safe.*
+
+SiloKit lets anyone with an idea build a real business application with AI, including applications
+that handle money. The AI builds the app; the SiloKit SDK provides the skeleton (identity, Silo
+isolation, Policy, Audit, Ledger, Escrow, security, deploy) that the AI must not invent.
+
+**Status (1 Dec 2026):**
+- Architecture: **ratified**.
+- `silokit/contracts`: **0.2.0** draft, git-initialised, 464 tests passing.
+- PHP SDK: not started.
+- Next milestone: **Developer Foundation v1** (Gates 1 + 2).
+- No real money.
+
+## Reading order
+
+| # | Page | For |
+| --- | --- | --- |
+| 1 | [vision.md](vision.md) | Everyone: mission, One-Stop Workshop, Day Test, licence, brand, reference apps |
+| 2 | [architecture/building-an-app.md](architecture/building-an-app.md) | Vibe coders and coding agents: the SDK is the skeleton, one import, facade |
+| 3 | [architecture/core-model.md](architecture/core-model.md) | Everyone: PERSON, PERSONA, SILO, HUB, Policy, Audit, Ledger, Wallet, Escrow, Never Raw |
+| 4 | [architecture/repositories.md](architecture/repositories.md) | Builders: locked build order, gates, `php-sdk` monorepo |
+| 5 | [architecture/modules.md](architecture/modules.md) | Module authors: classes, trust, Domain, Launch, Gigs, Platform, Frontend, Deploy |
+| 6 | [architecture/security.md](architecture/security.md) | Security: Sniffer Dog, 12 smells, modes, freeze authority |
+| 7 | [architecture/agents-and-change-control.md](architecture/agents-and-change-control.md) | Coding Agent, Live Agent, Deployment Controller |
+| 8 | [architecture/money.md](architecture/money.md) | Financial engine, lifecycles, evidence, real-money gate, revenue |
+| 9 | [architecture/interfaces.md](architecture/interfaces.md) | HTTP API, CLI, Admin, events |
+| 10 | [architecture/operations-and-testing.md](architecture/operations-and-testing.md) | Scale, infrastructure, recovery, test suites |
+| 11 | [governance.md](governance.md) | Contributors: levels, reviews, CLA, points, pool |
+| — | [decisions.md](decisions.md) | Register D1–D26: every resolved conflict and its status |
+| — | [open-items.md](open-items.md) | What is still blocked or pending |
+| — | [glossary.md](glossary.md) | Terms |
+| — | [spec/](spec/) | Source specifications |
+
+## Authority
+
+When documents disagree, the higher one wins:
+
+1. **v12.1.1:** approved engineering reference ([spec/silokit-v12.1.1.txt](spec/silokit-v12.1.1.txt)).
+2. **v12:** locked product vision, wherever v12.1.1 doesn't amend it ([spec/silokit-v12.md](spec/silokit-v12.md)).
+3. **BDFL decisions** recorded in [decisions.md](decisions.md) and
+   [`contracts/docs/amendments/v12.1.2-decisions.md`](https://github.com/Silokit/contracts/blob/main/docs/amendments/v12.1.2-decisions.md).
+4. **`silokit/contracts`:** source of truth for shapes, operations and lifecycles. SDKs follow it.
+5. **These docs:** explain and connect the above. If a page contradicts a source above it, the page
+   is wrong.
+
+Changing an approved invariant, financial rule, security boundary, build order or public contract
+requires a documented amendment and BDFL approval.
+
+## Layout
+
+| Repository | Contents |
+| --- | --- |
+| [Silokit/contracts](https://github.com/Silokit/contracts) | OpenAPI, schemas, events, state machines, conformance (build step 1; 0.2.0) |
+| [Silokit/docs](https://github.com/Silokit/docs) | This documentation (build step 13; architecture docs published early) |
+
+For agents: read [AGENTS.md](AGENTS.md) and [SKILL.md](SKILL.md).
