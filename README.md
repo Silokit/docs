@@ -9,7 +9,7 @@ isolation, Policy, Audit, Ledger, Escrow, security, deploy) that the AI must not
 **Status (1 Dec 2026):**
 - Architecture: **ratified**.
 - `silokit/contracts`: **0.2.0** draft, git-initialised, 464 tests passing.
-- PHP SDK: not started.
+- PHP SDK: `module-core-contracts` in progress (conforms to contracts 0.2.0); `module-core` next.
 - Next milestone: **Developer Foundation v1** (Gates 1 + 2).
 - No real money.
 
