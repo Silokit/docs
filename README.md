@@ -57,6 +57,7 @@ requires a documented amendment and BDFL approval.
 | [Silokit/contracts](https://github.com/Silokit/contracts) | OpenAPI, schemas, events, state machines, conformance (build step 1; 0.2.0) |
 | [Silokit/module-core-contracts](https://github.com/Silokit/module-core-contracts) | PHP contracts package (build step 2a) |
 | [Silokit/module-core](https://github.com/Silokit/module-core) | PHP Core: facade, Module Registry, Policy (build step 2b) |
+| [Silokit/module-security](https://github.com/Silokit/module-security) | Sniffer Dog (build step 3, Gate 2) |
 | [Silokit/docs](https://github.com/Silokit/docs) | This documentation (build step 13; architecture docs published early) |
 
 For agents: read [AGENTS.md](AGENTS.md) and [SKILL.md](SKILL.md).
