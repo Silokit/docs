@@ -20,7 +20,7 @@ isolation, Policy, Audit, Ledger, Escrow, security, deploy) that the AI must not
 | 1 | [vision.md](vision.md) | Everyone: mission, One-Stop Workshop, Day Test, licence, brand, reference apps |
 | 2 | [architecture/building-an-app.md](architecture/building-an-app.md) | Vibe coders and coding agents: the SDK is the skeleton, one import, facade |
 | 3 | [architecture/core-model.md](architecture/core-model.md) | Everyone: PERSON, PERSONA, SILO, HUB, Policy, Audit, Ledger, Wallet, Escrow, Never Raw |
-| 4 | [architecture/repositories.md](architecture/repositories.md) | Builders: locked build order, gates, `php-sdk` monorepo |
+| 4 | [architecture/repositories.md](architecture/repositories.md) | Builders: locked build order, gates, one repository per PHP package |
 | 5 | [architecture/modules.md](architecture/modules.md) | Module authors: classes, trust, Domain, Launch, Gigs, Platform, Frontend, Deploy |
 | 6 | [architecture/security.md](architecture/security.md) | Security: Sniffer Dog, 12 smells, modes, freeze authority |
 | 7 | [architecture/agents-and-change-control.md](architecture/agents-and-change-control.md) | Coding Agent, Live Agent, Deployment Controller |
