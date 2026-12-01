@@ -11,7 +11,7 @@ isolation, Policy, Audit, Ledger, Escrow, security, deploy) that the AI must not
 - `silokit/contracts`: **0.2.0** draft, git-initialised, 464 tests passing.
 - PHP SDK: one repository per package (D27). `module-core-contracts` conforms to contracts 0.2.0.
   `module-core` covers Gate 1 logic (isolation, Policy, audit, idempotency, outbox and events,
-  lifecycle, restore); its PostgreSQL code is written but not yet run against a database.
+  lifecycle, restore); all of it passes against PostgreSQL 16, including the Gate 1 acceptance flow.
 - Next milestone: **Developer Foundation v1** (Gates 1 + 2).
 - No real money.
 
