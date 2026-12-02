@@ -27,6 +27,10 @@
 interfaces in `module-core-contracts`, and Gate 2 passes only when both pass the simulated-transaction
 test together. The order itself is unchanged.
 
+**Gates 3 and 4 run in parallel** [[D29](../decisions.md#d29)], once Gate 2 has passed: their
+shared touchpoints (domain connection, readiness checks) are contracts first, and Gate 4 passes only
+after `module-domain` exists.
+
 **Placement of v12 repos that aren't in the order [[D9](../decisions.md#d9)]:**
 - CLI: lives in `module-core/bin/silokit` until it's split into `silokit/cli` at Gate 5.
 - Marketplace example: `Silokit/examples` (needed for Foundation v1) [[D27](../decisions.md#d27)].

@@ -32,7 +32,7 @@ isolation, Policy, Audit, Ledger, Escrow, security, deploy) that the AI must not
 | 9 | [architecture/interfaces.md](architecture/interfaces.md) | HTTP API, CLI, Admin, events |
 | 10 | [architecture/operations-and-testing.md](architecture/operations-and-testing.md) | Scale, infrastructure, recovery, test suites |
 | 11 | [governance.md](governance.md) | Contributors: levels, reviews, CLA, points, pool |
-| — | [decisions.md](decisions.md) | Register D1–D28: every resolved conflict and its status |
+| — | [decisions.md](decisions.md) | Register D1–D29: every resolved conflict and its status |
 | — | [open-items.md](open-items.md) | What is still blocked or pending |
 | — | [glossary.md](glossary.md) | Terms |
 | — | [spec/](spec/) | Source specifications |
