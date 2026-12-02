@@ -9,6 +9,12 @@
 | Optional (extensions) | Domain, Launch, Gigs, Platform, Frontend, Deploy |
 | Domain templates | Market, Stokvel, Clinic, Taxi, Church, Tutor, Bus, custom |
 
+**Proposed, not approved:** [SK-ARCH-13](sk-arch-13-review.md) would add about 19 modules
+(application platform: channels, conversation, memory, context, agent, workflow, evidence,
+configuration, communications; infrastructure platform: infrastructure, gateway, database, storage,
+backup, disaster recovery, observability, networking, cache, content delivery) and deepen commerce.
+None is in the build order yet; see the review for the conflicts and decisions needed.
+
 - **Production boot fails** without security enforcement. **Financial operations fail** without
   financial enforcement.
 - **Install** (Admin or CLI): compatibility check → Sniffer Dog scan → Policy → Audit → install →

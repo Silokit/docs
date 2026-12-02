@@ -32,6 +32,7 @@ isolation, Policy, Audit, Ledger, Escrow, security, deploy) that the AI must not
 | 9 | [architecture/interfaces.md](architecture/interfaces.md) | HTTP API, CLI, Admin, events |
 | 10 | [architecture/operations-and-testing.md](architecture/operations-and-testing.md) | Scale, infrastructure, recovery, test suites |
 | 11 | [governance.md](governance.md) | Contributors: levels, reviews, CLA, points, pool |
+| — | [architecture/sk-arch-13-review.md](architecture/sk-arch-13-review.md) | **Proposed** platform expansion (SK-ARCH-13): what fits, 12 conflicts with ratified decisions, decisions needed |
 | — | [decisions.md](decisions.md) | Register D1–D30: every resolved conflict and its status |
 | — | [open-items.md](open-items.md) | What is still blocked or pending |
 | — | [glossary.md](glossary.md) | Terms |
@@ -46,6 +47,9 @@ When documents disagree, the higher one wins:
 3. **BDFL decisions** recorded in [decisions.md](decisions.md) and
    [`contracts/docs/amendments/v12.1.2-decisions.md`](https://github.com/Silokit/contracts/blob/main/docs/amendments/v12.1.2-decisions.md).
 4. **`silokit/contracts`:** source of truth for shapes, operations and lifecycles. SDKs follow it.
+Proposals (the v12.1.2 items still held, and [SK-ARCH-13](architecture/sk-arch-13-review.md)) are not
+in force until the BDFL approves them; until then the sources above win.
+
 5. **These docs:** explain and connect the above. If a page contradicts a source above it, the page
    is wrong.
 
