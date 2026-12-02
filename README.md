@@ -58,6 +58,7 @@ requires a documented amendment and BDFL approval.
 | [Silokit/module-core-contracts](https://github.com/Silokit/module-core-contracts) | PHP contracts package (build step 2a) |
 | [Silokit/module-core](https://github.com/Silokit/module-core) | PHP Core: facade, Module Registry, Policy (build step 2b) |
 | [Silokit/module-security](https://github.com/Silokit/module-security) | Sniffer Dog (build step 3, Gate 2) |
+| [Silokit/module-ecommerce](https://github.com/Silokit/module-ecommerce) | Financial engine and commerce (build step 4, Gate 2; in parallel with step 3 under D28) |
 | [Silokit/docs](https://github.com/Silokit/docs) | This documentation (build step 13; architecture docs published early) |
 
 For agents: read [AGENTS.md](AGENTS.md) and [SKILL.md](SKILL.md).
