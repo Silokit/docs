@@ -34,6 +34,8 @@ Silo, audit, idempotency and rate limits.
 - Dashboard per Silo: GMV, orders, escrow, fees, payouts, disputes.
 - Pages: Live Agent, Deploy, Changes awaiting approval, Modules, Domain, Gigs, Catalogue, Orders,
   Wallets, Users, Launch, Security.
+- Look: [Tabler](https://github.com/tabler/tabler) (`@tabler/core`, MIT), pinned and self-hosted;
+  presentation only, every action through Core's API, Policy and Audit [[D30](../decisions.md#d30)].
 
 **Events.** Transactional outbox: business change and event commit atomically → worker publishes →
 idempotent consumer → retry → dead-letter queue. The event catalogue lives in `contracts/events/`.
