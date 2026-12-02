@@ -12,6 +12,8 @@ isolation, Policy, Audit, Ledger, Escrow, security, deploy) that the AI must not
 - PHP SDK: one repository per package (D27). `module-core-contracts` conforms to contracts 0.2.0.
   `module-core` covers Gate 1 logic (isolation, Policy, audit, idempotency, outbox and events,
   lifecycle, restore); all of it passes against PostgreSQL 16, including the Gate 1 acceptance flow.
+  Gate 2 is under way: `module-security` (Sniffer Dog) and `module-ecommerce` (Ledger, wallets,
+  escrow, disputes) in parallel under D28.
 - Next milestone: **Developer Foundation v1** (Gates 1 + 2).
 - No real money.
 
