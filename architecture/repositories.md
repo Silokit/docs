@@ -29,7 +29,9 @@ test together. The order itself is unchanged.
 
 **Gates 3 and 4 run in parallel** [[D29](../decisions.md#d29)], once Gate 2 has passed: their
 shared touchpoints (domain connection, readiness checks) are contracts first, and Gate 4 passes only
-after `module-domain` exists.
+after `module-domain` exists. Those contracts are drafted (2 Dec 2026, for review):
+[`contracts/docs/gates-3-4-touchpoints.md`](https://github.com/Silokit/contracts/blob/main/docs/gates-3-4-touchpoints.md),
+with PHP interfaces in `module-core-contracts` (`Readiness\`, `Domain\DomainConnections`).
 
 **Placement of v12 repos that aren't in the order [[D9](../decisions.md#d9)]:**
 - CLI: lives in `module-core/bin/silokit` until it's split into `silokit/cli` at Gate 5.
