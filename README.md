@@ -32,8 +32,9 @@ isolation, Policy, Audit, Ledger, Escrow, security, deploy) that the AI must not
 | 9 | [architecture/interfaces.md](architecture/interfaces.md) | HTTP API, CLI, Admin, events |
 | 10 | [architecture/operations-and-testing.md](architecture/operations-and-testing.md) | Scale, infrastructure, recovery, test suites |
 | 11 | [governance.md](governance.md) | Contributors: levels, reviews, CLA, points, pool |
-| — | [architecture/sk-arch-13-review.md](architecture/sk-arch-13-review.md) | **Proposed** platform expansion (SK-ARCH-13): what fits, 12 conflicts with ratified decisions, decisions needed |
-| — | [decisions.md](decisions.md) | Register D1–D30: every resolved conflict and its status |
+| — | [architecture/module-catalogue.md](architecture/module-catalogue.md) | Every module, built or proposed: status, boundaries, where to start |
+| — | [architecture/sk-arch-13-review.md](architecture/sk-arch-13-review.md) | SK-ARCH-13 platform expansion: what fits, 12 conflicts resolved by [D31](decisions.md#d31) |
+| — | [decisions.md](decisions.md) | Register D1–D31: every resolved conflict and its status |
 | — | [open-items.md](open-items.md) | What is still blocked or pending |
 | — | [glossary.md](glossary.md) | Terms |
 | — | [spec/](spec/) | Source specifications |

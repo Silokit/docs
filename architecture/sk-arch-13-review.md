@@ -3,9 +3,9 @@
 > Part of the SiloKit project docs. Authority: v12 (product vision) → amended by v12.1.1 (engineering) → ratified decisions. See [README](../README.md).
 
 **Proposal:** [SK-ARCH-13 v13.0 Revision 3](../spec/sk-arch-13-r3-PROPOSED.md), 2 Dec 2026.
-**Status:** **PROPOSED, not approved.** Nothing here is in force. Where it conflicts with v12.1.1 or a
-ratified decision (D1–D30), the ratified rule applies until the BDFL decides otherwise (SK-ARCH-13
-§2.2 says the same). **Reviewed:** 2 Dec 2026.
+**Status:** conflicts C1–C12 **resolved as recommended** by [D31](../decisions.md#d31) (BDFL, 2 Dec
+2026). SK-ARCH-13's new modules stay **PROPOSED** until each is verified and given a build step; they
+are listed in the [module catalogue](module-catalogue.md). **Reviewed:** 2 Dec 2026.
 
 SK-ARCH-13 expands SiloKit from the v12 module set into three platforms (Application, Commerce,
 Infrastructure) with about 25 modules, and requires every approved module to be published as a
@@ -70,7 +70,10 @@ These match what is ratified and, in several cases, already built:
   [decisions.md](../decisions.md), with amendments in the contracts repository. Recommended: keep
   one register, mapping each SK-ADR topic to a D-number when decided.
 
-## 5. Decisions needed
+## 5. Decisions (D31, 2 Dec 2026)
+
+All recommendations in §2 were adopted. C12: **FAKA iAction is a separate product that adopts
+SiloKit once SiloKit is ready.** The questions as they were put:
 
 1. **C1:** module catalogue now and repositories at their build step (recommended), or skeleton
    repositories for every approved module now (amendment)?
@@ -80,5 +83,5 @@ These match what is ratified and, in several cases, already built:
 5. Approve, change or defer SK-ARCH-13 as a whole, and which modules are in the first milestone after
    Developer Foundation v1.
 
-Until then, work continues on Gate 2 under the ratified architecture. Nothing built so far conflicts
-with SK-ARCH-13's invariants.
+Still open: verifying each proposed module (purpose, boundaries, contracts) and assigning its gate,
+and the missing v12.2 and SK-COM-ARCH-001 sources. Work continues on Gate 2.

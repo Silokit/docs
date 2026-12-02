@@ -13,7 +13,8 @@
 (application platform: channels, conversation, memory, context, agent, workflow, evidence,
 configuration, communications; infrastructure platform: infrastructure, gateway, database, storage,
 backup, disaster recovery, observability, networking, cache, content delivery) and deepen commerce.
-None is in the build order yet; see the review for the conflicts and decisions needed.
+None is in the build order yet. Conflicts resolved by [D31](../decisions.md#d31); every module, built or
+proposed, is in the [module catalogue](module-catalogue.md).
 
 - **Production boot fails** without security enforcement. **Financial operations fail** without
   financial enforcement.
