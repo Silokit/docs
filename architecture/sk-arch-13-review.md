@@ -83,5 +83,6 @@ SiloKit once SiloKit is ready.** The questions as they were put:
 5. Approve, change or defer SK-ARCH-13 as a whole, and which modules are in the first milestone after
    Developer Foundation v1.
 
-Still open: verifying each proposed module (purpose, boundaries, contracts) and assigning its gate,
-and the missing v12.2 and SK-COM-ARCH-001 sources. Work continues on Gate 2.
+Gates assigned by [D33](../decisions.md#d33) (3 Dec 2026), and the SDKs left Gate 5 ([D34](../decisions.md#d34)).
+Still open: verifying each proposed module (purpose, boundaries, contracts), and the missing v12.2 and
+SK-COM-ARCH-001 sources.

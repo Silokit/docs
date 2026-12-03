@@ -26,30 +26,30 @@ No module is production-approved. **No real money** anywhere (v12.1.1 §19). Las
 | `module-frontend` | 9 / Gate 4 (parallel with Gate 3, D29) | APPROVED, not started | (at step 9) | Client UIs: web, Flutter connection, WhatsApp/SMS clients; Admin on Tabler (D30) | Inbound transport, outbound delivery (D31 C10) |
 | `module-deploy` | 10 / Gate 4 (D29) | APPROVED, not started | (at step 10) | Releases, rollout, rollback; plans migrations (Core runs them, D31 C5) | Infrastructure lifecycle, recovery |
 
-## Proposed by SK-ARCH-13 (not in the build order)
+## Proposed by SK-ARCH-13 (gates assigned, not yet verified)
 
 Each needs verification (purpose, boundaries, contracts, dependencies) and a gate before it gets a
-repository. Suggested gates are from the [review](sk-arch-13-review.md) and are not decided.
+repository. Gates assigned by [D33](../decisions.md#d33) (3 Dec 2026).
 
-| Module | Platform | Status | Suggested gate | Owns | Does not own |
+| Module | Platform | Status | Gate (D33) | Owns | Does not own |
 | --- | --- | --- | --- | --- | --- |
-| `module-channels` | Application | PROPOSED | 3–5 | Inbound channel connections, webhooks, normalization | Outbound delivery; access decisions from a channel id |
-| `module-conversation` | Application | PROPOSED | 3–5 | Threads, messages, participants | Long-term memory; authorization |
-| `module-memory` | Application | PROPOSED | 3–5 | Governed memory with provenance, retention, deletion | Business records |
-| `module-context` | Application | PROPOSED | 3–5 | Assembling bounded context from authorized sources | Granting data access |
-| `module-agent` | Application | PROPOSED | 3–5 | Application agents and governed capability calls | Live Agent (stays in Core, D31 C9) |
-| `module-workflow` | Application | PROPOSED | 3–5 | General application workflows | Deploy, infrastructure, recovery or financial state |
-| `module-evidence` | Application | PROPOSED | 3–5 | Non-financial evidence and links to audit | Financial evidence (financial engine, D31 C8) |
-| `module-configuration` | Application | PROPOSED | 3–5 | Application and Silo runtime settings | `silokit.yaml` and its production rules (Core, D31 C11) |
-| `module-communications` | Application | PROPOSED | 3–5 | Outbound delivery, consent and suppression at dispatch, typed non-executable templates | Inbound channels; source business domains |
+| `module-channels` | Application | PROPOSED | 4 | Inbound channel connections, webhooks, normalization | Outbound delivery; access decisions from a channel id |
+| `module-conversation` | Application | PROPOSED | App Platform milestone | Threads, messages, participants | Long-term memory; authorization |
+| `module-memory` | Application | PROPOSED | App Platform milestone | Governed memory with provenance, retention, deletion | Business records |
+| `module-context` | Application | PROPOSED | App Platform milestone | Assembling bounded context from authorized sources | Granting data access |
+| `module-agent` | Application | PROPOSED | App Platform milestone | Application agents and governed capability calls | Live Agent (stays in Core, D31 C9) |
+| `module-workflow` | Application | PROPOSED | App Platform milestone | General application workflows | Deploy, infrastructure, recovery or financial state |
+| `module-evidence` | Application | PROPOSED | App Platform milestone | Non-financial evidence and links to audit | Financial evidence (financial engine, D31 C8) |
+| `module-configuration` | Application | PROPOSED | App Platform milestone | Application and Silo runtime settings | `silokit.yaml` and its production rules (Core, D31 C11) |
+| `module-communications` | Application | PROPOSED | 4 | Outbound delivery, consent and suppression at dispatch, typed non-executable templates | Inbound channels; source business domains |
 | `module-infrastructure` | Infrastructure | PROPOSED | 5 | Infrastructure resource lifecycle | Software deployment, recovery |
 | `module-gateway` | Infrastructure | PROPOSED | 4 | Ingress routes, safe reload, last-known-good rollback | Tenant routing authority (Core) |
-| `module-database` | Infrastructure | PROPOSED | 4–5 | Database provisioning and lifecycle metadata | Tenant routing and access (Core); running migrations (Core) |
+| `module-database` | Infrastructure | PROPOSED | 5 | Database provisioning and lifecycle metadata | Tenant routing and access (Core); running migrations (Core) |
 | `module-storage` | Infrastructure | PROPOSED | 4 | Object and file storage contracts and adapters | Authorization of uploads (Policy) |
-| `module-backup` | Infrastructure | PROPOSED | 4–5 | Backup schedules, verification, restore points, independent key recovery | Restore authority and the money gate (Core, D31 C4) |
+| `module-backup` | Infrastructure | PROPOSED | 5 | Backup schedules, verification, restore points, independent key recovery | Restore authority and the money gate (Core, D31 C4) |
 | `module-disaster-recovery` | Infrastructure | PROPOSED | 5 | Recovery plans, drills, failover orchestration | As above (Core) |
 | `module-observability` | Infrastructure | PROPOSED | 4 | Logs, metrics, traces, health, with redaction | Audit (Core) |
-| `module-networking` | Infrastructure | PROPOSED | 4–5 | Networks, firewalls, DNS and certificate integration | Domains (`module-domain`) |
+| `module-networking` | Infrastructure | PROPOSED | 5 | Networks, firewalls, DNS and certificate integration | Domains (`module-domain`) |
 | `module-cache` | Infrastructure | PROPOSED | 4 | Cache contracts, classification (unknown = not cacheable), Silo-scoped keys | Any authoritative state |
 | `module-content-delivery` | Infrastructure | PROPOSED | 4 | CDN and edge delivery, purge, public-only caching | Application content |
 

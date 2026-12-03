@@ -14,12 +14,12 @@
 | 8 | `Silokit/module-platform` | 3 |
 | 9 | `Silokit/module-frontend` | 4 Frontend + deployment |
 | 10 | `Silokit/module-deploy` | 4 |
-| 11 | `silokit/flutter-sdk` | 5 Multi-SDK, tooling, Cloud |
-| 12 | `silokit/react-sdk` | 5 |
-| 13 | `silokit/docs` | 5 |
+| 11 | `silokit/flutter-sdk` | Unscheduled [[D34](../decisions.md#d34)] |
+| 12 | `silokit/react-sdk` | Unscheduled [D34] |
+| 13 | `silokit/docs` | 5 Ecosystem tooling and Cloud |
 | 14 | `silokit/mcp` | 5 |
 | 15 | `silokit/modules` (+ `silokit/templates` split out) | 5 |
-| 16 | Java, Python, Node and Go SDKs | 5 |
+| 16 | Java, Python, Node and Go SDKs | Unscheduled [D34] |
 | 17 | `silokit/cloud` | 5 |
 | 18 | `silokit/points-bot` | 5 |
 
@@ -32,6 +32,18 @@ shared touchpoints (domain connection, readiness checks) are contracts first, an
 after `module-domain` exists. Those contracts are drafted (2 Dec 2026, for review):
 [`contracts/docs/gates-3-4-touchpoints.md`](https://github.com/Silokit/contracts/blob/main/docs/gates-3-4-touchpoints.md),
 with PHP interfaces in `module-core-contracts` (`Readiness\`, `Domain\DomainConnections`).
+
+**Gate contents changed [[D33](../decisions.md#d33), [D34](../decisions.md#d34)]:**
+- Gate 4 also takes `module-gateway`, `module-observability`, `module-storage`, `module-cache`,
+  `module-content-delivery`, `module-channels` and `module-communications`.
+- Gate 5 is **Ecosystem tooling and Cloud**: steps 13, 14, 15, 17, 18 plus `module-infrastructure`,
+  `module-database`, `module-networking`, `module-backup` and `module-disaster-recovery`. Its acceptance
+  test: each deliverable passes its own tests, and Cloud provisions, scales and recovers a multi-Silo
+  test deployment.
+- The SDKs (steps 11, 12, 16) are unscheduled. The **Application Platform milestone** (after
+  Developer Foundation v1) holds conversation, memory, context, agent, workflow, evidence and
+  configuration.
+- Each of these modules needs a one-page verification before its repository (D31 C1).
 
 **Placement of v12 repos that aren't in the order [[D9](../decisions.md#d9)]:**
 - CLI: lives in `module-core/bin/silokit` until it's split into `silokit/cli` at Gate 5.

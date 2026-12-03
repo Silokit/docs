@@ -14,8 +14,8 @@ isolation, Policy, Audit, Ledger, Escrow, security, deploy) that the AI must not
   lifecycle, restore); all of it passes against PostgreSQL 16, including the Gate 1 acceptance flow.
   **Gate 2's acceptance test passes** on PostgreSQL 16 (`module-core`): a complete simulated sale,
   partial settlement and recovery, with Sniffer Dog and the financial engine (Ledger, wallets, escrow,
-  disputes, payments, withdrawals, reconciliation). Gate 2 still needs fees (decision F2) and
-  chargebacks (decision F3).
+  disputes, payments, withdrawals, reconciliation). Fees (F2) and chargebacks (F3) were decided on
+  3 Dec 2026 ([D32](decisions.md#d32)) and are being built; Gate 2 closes when they pass.
 - Next milestone: **Developer Foundation v1** (Gates 1 + 2).
 - No real money.
 
