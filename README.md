@@ -20,9 +20,9 @@ isolation, Policy, Audit, Ledger, Escrow, security, deploy) that the AI must not
   approval, domain connections (D29), the domain readiness check.
 - The marketplace example is a **thin app** ([D36](decisions.md#d36)) and is built: it installs SiloKit
   with Composer, boots from `silokit.yaml` (Core's new `Boot`, with module service providers) and
-  runs a complete simulated sale through the facade, tested on PostgreSQL. It waits for the
-  `Silokit/examples` repository to be created on GitHub. `module-gigs` is skipped for now (BDFL, 3 Dec);
-  how that affects Gate 3's acceptance test is open ([open items](open-items.md)).
+  runs a complete simulated sale through the facade, tested on PostgreSQL in CI
+  ([Silokit/examples](https://github.com/Silokit/examples)). `module-gigs` is deferred (BDFL, 3 Dec), so
+  Gate 3 stays open: its acceptance test is unchanged.
 - No real money.
 
 ## Reading order
