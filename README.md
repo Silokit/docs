@@ -18,9 +18,9 @@ isolation, Policy, Audit, Ledger, Escrow, security, deploy) that the AI must not
   ([D32](decisions.md#d32)). All 14 Gate 2 proof tests are met. **Gate 2 passes** (3 Dec 2026).
 - Gates 1 and 2 pass. **Now building `module-domain`** (step 5, Gate 3): domains, DNS changes under
   approval, domain connections (D29), the domain readiness check.
-- BDFL, 3 Dec 2026: the marketplace example is **not to be built** for now, and `module-gigs` is
-  **skipped** for now. How that affects Developer Foundation v1 and Gate 3's acceptance test is open
-  ([open items](open-items.md)).
+- The marketplace example is a **thin app** ([D36](decisions.md#d36)): Composer install, boot from
+  `silokit.yaml`, a simulated sale through the facade. `module-gigs` is skipped for now (BDFL, 3 Dec);
+  how that affects Gate 3's acceptance test is open ([open items](open-items.md)).
 - No real money.
 
 ## Reading order
