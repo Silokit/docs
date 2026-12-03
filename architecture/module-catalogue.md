@@ -19,7 +19,7 @@ No module is production-approved. **No real money** anywhere (v12.1.1 §19). Las
 | `module-core` | 2b / Gate 1 | TESTED/CONFORMANT for Gate 1 (PostgreSQL 16) | [Silokit/module-core](https://github.com/Silokit/module-core) | Facade, Silo isolation, Policy, Audit, idempotency, outbox, Module Registry, Silo lifecycle, restore and the money gate, migrations, Live Agent | Domain logic of any module |
 | `module-security` | 3 / Gate 2 | TESTED/CONFORMANT for Gate 2 (PostgreSQL 16) | [Silokit/module-security](https://github.com/Silokit/module-security) | Sniffer Dog: freezes, emergency controls, runtime rules, install and supply-chain scans | Policy decisions |
 | `module-ecommerce` | 4 / Gate 2 | TESTED/CONFORMANT for Gate 2 (PostgreSQL 16) | [Silokit/module-ecommerce](https://github.com/Silokit/module-ecommerce) | **Financial engine** (Ledger, wallets, escrow, payments, withdrawals, reconciliation) and commerce (products, orders), behind an internal boundary (D31 C3) | A second ledger anywhere; provider SDKs in domain code |
-| `module-domain` | 5 / Gate 3 | APPROVED, not started | (at step 5) | Domains, DNS, SSL, registrar adapters | Deployment |
+| `module-domain` | 5 / Gate 3 | IN DEVELOPMENT | [Silokit/module-domain](https://github.com/Silokit/module-domain) | Domains, DNS, SSL, registrar adapters | Deployment |
 | `module-launch` | 6 / Gate 3 | APPROVED, not started | (at step 6) | Legal, KYC, onboarding, readiness checks | Deployment |
 | `module-gigs` | 7 / Gate 3 | APPROVED, not started | (at step 7) | Community gigs with escrow | Money authority (uses the financial engine) |
 | `module-platform` | 8 / Gate 3 | APPROVED, not started | (at step 8) | Platform link, experts, marketplace, dashboard | Tenant data |

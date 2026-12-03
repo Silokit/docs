@@ -16,8 +16,11 @@ isolation, Policy, Audit, Ledger, Escrow, security, deploy) that the AI must not
   partial settlement and recovery, with Sniffer Dog and the financial engine (Ledger, wallets, escrow,
   disputes, payments, withdrawals, reconciliation), **now with fees (F2) and chargebacks (F3)**
   ([D32](decisions.md#d32)). All 14 Gate 2 proof tests are met. **Gate 2 passes** (3 Dec 2026).
-- Next milestone: **Developer Foundation v1** (Gates 1 + 2): Gates 1 and 2 pass; the working marketplace
-  example (`Silokit/examples`) is still to build. Gates 3 and 4 may start (D29).
+- Gates 1 and 2 pass. **Now building `module-domain`** (step 5, Gate 3): domains, DNS changes under
+  approval, domain connections (D29), the domain readiness check.
+- BDFL, 3 Dec 2026: the marketplace example is **not to be built** for now, and `module-gigs` is
+  **skipped** for now. How that affects Developer Foundation v1 and Gate 3's acceptance test is open
+  ([open items](open-items.md)).
 - No real money.
 
 ## Reading order
