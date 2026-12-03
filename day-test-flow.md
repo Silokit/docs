@@ -13,8 +13,8 @@
 >   (v12.1.1 §19). Until then, the 17:00 "first real order" step runs with test money.
 >
 > `my-faka` and `my-faka.co.za` are synthetic examples. **FAKA iAction** is a separate product that
-> adopts SiloKit once it is ready ([D31](decisions.md#d31) C12). The marketplace example is on hold
-> (BDFL, 3 Dec 2026; see [open items](open-items.md)).
+> adopts SiloKit once it is ready ([D31](decisions.md#d31) C12). The open proof app is the thin
+> marketplace example in [Silokit/examples](https://github.com/Silokit/examples) ([D36](decisions.md#d36)).
 
 ### Flow Diagram
 

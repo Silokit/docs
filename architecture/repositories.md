@@ -44,7 +44,7 @@ with PHP interfaces in `module-core-contracts` (`Readiness\`, `Domain\DomainConn
   Developer Foundation v1) holds conversation, memory, context, agent, workflow, evidence and
   configuration.
 - All 19 were approved and scaffolded as skeleton repositories on 3 Dec 2026
-  [[D36](../decisions.md#d36)]; see the [module catalogue](module-catalogue.md). Gates are unchanged.
+  [[D37](../decisions.md#d37)]; see the [module catalogue](module-catalogue.md). Gates are unchanged.
 
 **Placement of v12 repos that aren't in the order [[D9](../decisions.md#d9)]:**
 - CLI: lives in `module-core/bin/silokit` until it's split into `silokit/cli` at Gate 5.
@@ -73,9 +73,9 @@ access. Composer names don't change (`silokit/module-core` …). Applications st
 | `Silokit/module-security` | Sniffer Dog |
 | `Silokit/module-ecommerce` | Catalogue, orders, payments, fee, ledger, wallet, escrow |
 | `Silokit/module-domain`, `-launch`, `-gigs`, `-platform`, `-frontend`, `-deploy` | Optional modules |
-| `Silokit/module-channels`, `-communications`, `-gateway`, `-observability`, `-storage`, `-cache`, `-content-delivery` | SK-ARCH-13 optional modules, Gate 4 (skeletons, D36) |
-| `Silokit/module-infrastructure`, `-database`, `-networking`, `-backup`, `-disaster-recovery` | SK-ARCH-13 optional modules, Gate 5 (skeletons, D36) |
-| `Silokit/module-conversation`, `-memory`, `-context`, `-agent`, `-workflow`, `-evidence`, `-configuration` | SK-ARCH-13 optional modules, Application Platform milestone (skeletons, D36) |
+| `Silokit/module-channels`, `-communications`, `-gateway`, `-observability`, `-storage`, `-cache`, `-content-delivery` | SK-ARCH-13 optional modules, Gate 4 (skeletons, D37) |
+| `Silokit/module-infrastructure`, `-database`, `-networking`, `-backup`, `-disaster-recovery` | SK-ARCH-13 optional modules, Gate 5 (skeletons, D37) |
+| `Silokit/module-conversation`, `-memory`, `-context`, `-agent`, `-workflow`, `-evidence`, `-configuration` | SK-ARCH-13 optional modules, Application Platform milestone (skeletons, D37) |
 | `Silokit/module-stokvel`, `-clinic`, `-taxi` … | Domain-template modules |
 | `Silokit/examples` | Marketplace example |
 

@@ -57,7 +57,7 @@ When documents disagree, the higher one wins:
    [`contracts/docs/amendments/v12.1.2-decisions.md`](https://github.com/Silokit/contracts/blob/main/docs/amendments/v12.1.2-decisions.md).
 4. **`silokit/contracts`:** source of truth for shapes, operations and lifecycles. SDKs follow it.
 Proposals (the v12.1.2 items still held, and [SK-ARCH-13](architecture/sk-arch-13-review.md) apart from its
-19 modules, approved by [D36](decisions.md#d36)) are not in force until the BDFL approves them; until then the sources above win.
+19 modules, approved by [D37](decisions.md#d37)) are not in force until the BDFL approves them; until then the sources above win.
 
 5. **These docs:** explain and connect the above. If a page contradicts a source above it, the page
    is wrong.

@@ -7,7 +7,7 @@
 2026). SK-ARCH-13's new modules stay **PROPOSED** until each is verified and given a build step; they
 are listed in the [module catalogue](module-catalogue.md). **Reviewed:** 2 Dec 2026.
 
-> **Update, 3 Dec 2026 ([D36](../decisions.md#d36)):** the BDFL approved all 19 new modules and they are
+> **Update, 3 Dec 2026 ([D37](../decisions.md#d37)):** the BDFL approved all 19 new modules and they are
 > scaffolded as skeleton repositories; see the [module catalogue](module-catalogue.md).
 
 SK-ARCH-13 expands SiloKit from the v12 module set into three platforms (Application, Commerce,

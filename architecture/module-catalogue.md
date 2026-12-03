@@ -4,7 +4,7 @@
 
 Every SiloKit module, built, approved or proposed, in one place ([D31](../decisions.md#d31), C1). A
 module gets its own repository when it is **verified and assigned a build step**, or, for the
-SK-ARCH-13 modules, when the BDFL approves it for scaffolding ([D36](../decisions.md#d36)).
+SK-ARCH-13 modules, when the BDFL approves it for scaffolding ([D37](../decisions.md#d37)).
 Statuses follow SK-ARCH-13 Appendix B:
 
 `PROPOSED → VERIFIED → APPROVED → SCAFFOLDED → IN DEVELOPMENT → IMPLEMENTED → TESTED/CONFORMANT → APPROVED FOR RELEASE → PRODUCTION-APPROVED`
@@ -27,9 +27,9 @@ No module is production-approved. **No real money** anywhere (v12.1.1 §19). Las
 | `module-frontend` | 9 / Gate 4 (parallel with Gate 3, D29) | APPROVED, not started | (at step 9) | Client UIs: web, Flutter connection, WhatsApp/SMS clients; Admin on Tabler (D30) | Inbound transport, outbound delivery (D31 C10) |
 | `module-deploy` | 10 / Gate 4 (D29) | APPROVED, not started | (at step 10) | Releases, rollout, rollback; plans migrations (Core runs them, D31 C5) | Infrastructure lifecycle, recovery |
 
-## SK-ARCH-13 modules (approved and scaffolded, D36)
+## SK-ARCH-13 modules (approved and scaffolded, D37)
 
-Approved by the BDFL on 3 Dec 2026 and scaffolded the same day ([D36](../decisions.md#d36)). Gates
+Approved by the BDFL on 3 Dec 2026 and scaffolded the same day ([D37](../decisions.md#d37)). Gates
 assigned by [D33](../decisions.md#d33); none has a build step yet. Each repository is a **skeleton**: a
 Registry entry, a least-privilege manifest, CI, and a README in SK-ARCH-13 Appendix A form (purpose,
 boundaries, consumers, dependencies, where to start). No functionality is built.
