@@ -3,8 +3,9 @@
 > Part of the SiloKit project docs. Authority: v12 (product vision) → amended by v12.1.1 (engineering) → ratified decisions. See [README](../README.md).
 
 Every SiloKit module, built, approved or proposed, in one place ([D31](../decisions.md#d31), C1). A
-module gets its own repository when it is **verified and assigned a build step**; until then it lives
-here. Statuses follow SK-ARCH-13 Appendix B:
+module gets its own repository when it is **verified and assigned a build step**, or, for the
+SK-ARCH-13 modules, when the BDFL approves it for scaffolding ([D36](../decisions.md#d36)).
+Statuses follow SK-ARCH-13 Appendix B:
 
 `PROPOSED → VERIFIED → APPROVED → SCAFFOLDED → IN DEVELOPMENT → IMPLEMENTED → TESTED/CONFORMANT → APPROVED FOR RELEASE → PRODUCTION-APPROVED`
 
@@ -26,32 +27,34 @@ No module is production-approved. **No real money** anywhere (v12.1.1 §19). Las
 | `module-frontend` | 9 / Gate 4 (parallel with Gate 3, D29) | APPROVED, not started | (at step 9) | Client UIs: web, Flutter connection, WhatsApp/SMS clients; Admin on Tabler (D30) | Inbound transport, outbound delivery (D31 C10) |
 | `module-deploy` | 10 / Gate 4 (D29) | APPROVED, not started | (at step 10) | Releases, rollout, rollback; plans migrations (Core runs them, D31 C5) | Infrastructure lifecycle, recovery |
 
-## Proposed by SK-ARCH-13 (gates assigned, not yet verified)
+## SK-ARCH-13 modules (approved and scaffolded, D36)
 
-Each needs verification (purpose, boundaries, contracts, dependencies) and a gate before it gets a
-repository. Gates assigned by [D33](../decisions.md#d33) (3 Dec 2026).
+Approved by the BDFL on 3 Dec 2026 and scaffolded the same day ([D36](../decisions.md#d36)). Gates
+assigned by [D33](../decisions.md#d33); none has a build step yet. Each repository is a **skeleton**: a
+Registry entry, a least-privilege manifest, CI, and a README in SK-ARCH-13 Appendix A form (purpose,
+boundaries, consumers, dependencies, where to start). No functionality is built.
 
-| Module | Platform | Status | Gate (D33) | Owns | Does not own |
-| --- | --- | --- | --- | --- | --- |
-| `module-channels` | Application | PROPOSED | 4 | Inbound channel connections, webhooks, normalization | Outbound delivery; access decisions from a channel id |
-| `module-conversation` | Application | PROPOSED | App Platform milestone | Threads, messages, participants | Long-term memory; authorization |
-| `module-memory` | Application | PROPOSED | App Platform milestone | Governed memory with provenance, retention, deletion | Business records |
-| `module-context` | Application | PROPOSED | App Platform milestone | Assembling bounded context from authorized sources | Granting data access |
-| `module-agent` | Application | PROPOSED | App Platform milestone | Application agents and governed capability calls | Live Agent (stays in Core, D31 C9) |
-| `module-workflow` | Application | PROPOSED | App Platform milestone | General application workflows | Deploy, infrastructure, recovery or financial state |
-| `module-evidence` | Application | PROPOSED | App Platform milestone | Non-financial evidence and links to audit | Financial evidence (financial engine, D31 C8) |
-| `module-configuration` | Application | PROPOSED | App Platform milestone | Application and Silo runtime settings | `silokit.yaml` and its production rules (Core, D31 C11) |
-| `module-communications` | Application | PROPOSED | 4 | Outbound delivery, consent and suppression at dispatch, typed non-executable templates | Inbound channels; source business domains |
-| `module-infrastructure` | Infrastructure | PROPOSED | 5 | Infrastructure resource lifecycle | Software deployment, recovery |
-| `module-gateway` | Infrastructure | PROPOSED | 4 | Ingress routes, safe reload, last-known-good rollback | Tenant routing authority (Core) |
-| `module-database` | Infrastructure | PROPOSED | 5 | Database provisioning and lifecycle metadata | Tenant routing and access (Core); running migrations (Core) |
-| `module-storage` | Infrastructure | PROPOSED | 4 | Object and file storage contracts and adapters | Authorization of uploads (Policy) |
-| `module-backup` | Infrastructure | PROPOSED | 5 | Backup schedules, verification, restore points, independent key recovery | Restore authority and the money gate (Core, D31 C4) |
-| `module-disaster-recovery` | Infrastructure | PROPOSED | 5 | Recovery plans, drills, failover orchestration | As above (Core) |
-| `module-observability` | Infrastructure | PROPOSED | 4 | Logs, metrics, traces, health, with redaction | Audit (Core) |
-| `module-networking` | Infrastructure | PROPOSED | 5 | Networks, firewalls, DNS and certificate integration | Domains (`module-domain`) |
-| `module-cache` | Infrastructure | PROPOSED | 4 | Cache contracts, classification (unknown = not cacheable), Silo-scoped keys | Any authoritative state |
-| `module-content-delivery` | Infrastructure | PROPOSED | 4 | CDN and edge delivery, purge, public-only caching | Application content |
+| Module | Platform | Status | Gate (D33) | Repository | Owns | Does not own |
+| --- | --- | --- | --- | --- | --- | --- |
+| `module-channels` | Application | SCAFFOLDED | 4 | [Silokit/module-channels](https://github.com/Silokit/module-channels) | Inbound channel connections, webhooks, normalization | Outbound delivery; access decisions from a channel id |
+| `module-conversation` | Application | SCAFFOLDED | App Platform milestone | [Silokit/module-conversation](https://github.com/Silokit/module-conversation) | Threads, messages, participants | Long-term memory; authorization |
+| `module-memory` | Application | SCAFFOLDED | App Platform milestone | [Silokit/module-memory](https://github.com/Silokit/module-memory) | Governed memory with provenance, retention, deletion | Business records |
+| `module-context` | Application | SCAFFOLDED | App Platform milestone | [Silokit/module-context](https://github.com/Silokit/module-context) | Assembling bounded context from authorized sources | Granting data access |
+| `module-agent` | Application | SCAFFOLDED | App Platform milestone | [Silokit/module-agent](https://github.com/Silokit/module-agent) | Application agents and governed capability calls | Live Agent (stays in Core, D31 C9) |
+| `module-workflow` | Application | SCAFFOLDED | App Platform milestone | [Silokit/module-workflow](https://github.com/Silokit/module-workflow) | General application workflows | Deploy, infrastructure, recovery or financial state |
+| `module-evidence` | Application | SCAFFOLDED | App Platform milestone | [Silokit/module-evidence](https://github.com/Silokit/module-evidence) | Non-financial evidence and links to audit | Financial evidence (financial engine, D31 C8) |
+| `module-configuration` | Application | SCAFFOLDED | App Platform milestone | [Silokit/module-configuration](https://github.com/Silokit/module-configuration) | Application and Silo runtime settings | `silokit.yaml` and its production rules (Core, D31 C11) |
+| `module-communications` | Application | SCAFFOLDED | 4 | [Silokit/module-communications](https://github.com/Silokit/module-communications) | Outbound delivery, consent and suppression at dispatch, typed non-executable templates | Inbound channels; source business domains |
+| `module-infrastructure` | Infrastructure | SCAFFOLDED | 5 | [Silokit/module-infrastructure](https://github.com/Silokit/module-infrastructure) | Infrastructure resource lifecycle | Software deployment, recovery |
+| `module-gateway` | Infrastructure | SCAFFOLDED | 4 | [Silokit/module-gateway](https://github.com/Silokit/module-gateway) | Ingress routes, safe reload, last-known-good rollback | Tenant routing authority (Core) |
+| `module-database` | Infrastructure | SCAFFOLDED | 5 | [Silokit/module-database](https://github.com/Silokit/module-database) | Database provisioning and lifecycle metadata | Tenant routing and access (Core); running migrations (Core) |
+| `module-storage` | Infrastructure | SCAFFOLDED | 4 | [Silokit/module-storage](https://github.com/Silokit/module-storage) | Object and file storage contracts and adapters | Authorization of uploads (Policy) |
+| `module-backup` | Infrastructure | SCAFFOLDED | 5 | [Silokit/module-backup](https://github.com/Silokit/module-backup) | Backup schedules, verification, restore points, independent key recovery | Restore authority and the money gate (Core, D31 C4) |
+| `module-disaster-recovery` | Infrastructure | SCAFFOLDED | 5 | [Silokit/module-disaster-recovery](https://github.com/Silokit/module-disaster-recovery) | Recovery plans, drills, failover orchestration | As above (Core) |
+| `module-observability` | Infrastructure | SCAFFOLDED | 4 | [Silokit/module-observability](https://github.com/Silokit/module-observability) | Logs, metrics, traces, health, with redaction | Audit (Core) |
+| `module-networking` | Infrastructure | SCAFFOLDED | 5 | [Silokit/module-networking](https://github.com/Silokit/module-networking) | Networks, firewalls, DNS and certificate integration | Domains (`module-domain`) |
+| `module-cache` | Infrastructure | SCAFFOLDED | 4 | [Silokit/module-cache](https://github.com/Silokit/module-cache) | Cache contracts, classification (unknown = not cacheable), Silo-scoped keys | Any authoritative state |
+| `module-content-delivery` | Infrastructure | SCAFFOLDED | 4 | [Silokit/module-content-delivery](https://github.com/Silokit/module-content-delivery) | CDN and edge delivery, purge, public-only caching | Application content |
 
 Commerce depth from SK-ARCH-13 §9 (cart, checkout orchestration, inventory and reservations,
 fulfilment, returns, tax) belongs to `module-ecommerce` and needs contracts before code.
@@ -63,9 +66,9 @@ fulfilment, returns, tax) belongs to `module-ecommerce` and needs contracts befo
 - **Approved modules (steps 5–10):** contracts first. Draft the module's schemas, events and state
   machines in `Silokit/contracts`, then its interfaces in `module-core-contracts`. For Gates 3 and 4,
   the shared touchpoints (domain connection, readiness checks) come first (D29).
-- **Proposed modules:** verification first. Write a one-page proposal for one module (purpose, owns /
-  does not own, contracts, events, data and Silo scope, dependencies, tests) against SK-ARCH-13 and
-  this catalogue, for BDFL review. No repository until it is verified and given a build step.
+- **SK-ARCH-13 modules (scaffolded):** start from the module README's "Where to start". Contracts
+  first, as above; Gate 4 modules before Gate 5 and the Application Platform milestone. Open an ADR in
+  the module's `docs/decisions/` before changing a boundary.
 
 ## Adopters
 
