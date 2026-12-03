@@ -8,7 +8,7 @@ here. Statuses follow SK-ARCH-13 Appendix B:
 
 `PROPOSED → VERIFIED → APPROVED → SCAFFOLDED → IN DEVELOPMENT → IMPLEMENTED → TESTED/CONFORMANT → APPROVED FOR RELEASE → PRODUCTION-APPROVED`
 
-No module is production-approved. **No real money** anywhere (v12.1.1 §19). Last updated 2 Dec 2026.
+No module is production-approved. **No real money** anywhere (v12.1.1 §19). Last updated 3 Dec 2026.
 
 ## Built or in the locked build order
 
@@ -17,8 +17,8 @@ No module is production-approved. **No real money** anywhere (v12.1.1 §19). Las
 | `contracts` | 1 / Gate 1 | TESTED/CONFORMANT (0.2.0 draft) | [Silokit/contracts](https://github.com/Silokit/contracts) | Schemas, events, state machines, conformance | Any implementation |
 | `module-core-contracts` | 2a / Gate 1 | IN DEVELOPMENT, conforms to contracts 0.2.0 | [Silokit/module-core-contracts](https://github.com/Silokit/module-core-contracts) | PHP value objects and interfaces every module builds on | Logic, storage |
 | `module-core` | 2b / Gate 1 | TESTED/CONFORMANT for Gate 1 (PostgreSQL 16) | [Silokit/module-core](https://github.com/Silokit/module-core) | Facade, Silo isolation, Policy, Audit, idempotency, outbox, Module Registry, Silo lifecycle, restore and the money gate, migrations, Live Agent | Domain logic of any module |
-| `module-security` | 3 / Gate 2 | IN DEVELOPMENT | [Silokit/module-security](https://github.com/Silokit/module-security) | Sniffer Dog: freezes, emergency controls, runtime rules, install and supply-chain scans | Policy decisions |
-| `module-ecommerce` | 4 / Gate 2 | IN DEVELOPMENT | [Silokit/module-ecommerce](https://github.com/Silokit/module-ecommerce) | **Financial engine** (Ledger, wallets, escrow, payments, withdrawals, reconciliation) and commerce (products, orders), behind an internal boundary (D31 C3) | A second ledger anywhere; provider SDKs in domain code |
+| `module-security` | 3 / Gate 2 | TESTED/CONFORMANT for Gate 2 (PostgreSQL 16) | [Silokit/module-security](https://github.com/Silokit/module-security) | Sniffer Dog: freezes, emergency controls, runtime rules, install and supply-chain scans | Policy decisions |
+| `module-ecommerce` | 4 / Gate 2 | TESTED/CONFORMANT for Gate 2 (PostgreSQL 16) | [Silokit/module-ecommerce](https://github.com/Silokit/module-ecommerce) | **Financial engine** (Ledger, wallets, escrow, payments, withdrawals, reconciliation) and commerce (products, orders), behind an internal boundary (D31 C3) | A second ledger anywhere; provider SDKs in domain code |
 | `module-domain` | 5 / Gate 3 | APPROVED, not started | (at step 5) | Domains, DNS, SSL, registrar adapters | Deployment |
 | `module-launch` | 6 / Gate 3 | APPROVED, not started | (at step 6) | Legal, KYC, onboarding, readiness checks | Deployment |
 | `module-gigs` | 7 / Gate 3 | APPROVED, not started | (at step 7) | Community gigs with escrow | Money authority (uses the financial engine) |
