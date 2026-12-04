@@ -36,6 +36,11 @@ Silo, audit, idempotency and rate limits.
   Wallets, Users, Launch, Security.
 - Look: [Tabler](https://github.com/tabler/tabler) (`@tabler/core`, MIT), pinned and self-hosted;
   presentation only, every action through Core's API, Policy and Audit [[D30](../decisions.md#d30)].
+- Where it lives: the Admin UI is a client in `module-frontend` (Gate 4). Core serves its API, Policy,
+  audit, approvals and Live Agent. Each module declares its own pages (`Module\ProvidesAdminPages`
+  in `module-core-contracts`): title, route, section, and the Policy action needed to see the page.
+  `Module\AdminMenu` builds the menu from what is installed, so a page appears only when its module
+  is installed and Policy allows the viewer.
 
 **Events.** Transactional outbox: business change and event commit atomically → worker publishes →
 idempotent consumer → retry → dead-letter queue. The event catalogue lives in `contracts/events/`.
