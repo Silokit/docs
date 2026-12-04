@@ -5,7 +5,7 @@
 | Item | Waiting for |
 | --- | --- |
 | Contract follow-up | escrow-leg machine has no `submitted → cancelled` for a leg whose non-submission is confirmed when a dispute opens (the conformance reference cancels it; `module-ecommerce` follows the reference); F6 shape change (owner approval in place of BDFL in `real-money-enablement`) after legal review; F1/F4 designs; endpoints listed in `contracts/docs/api-mapping.md` at their gates |
-| Legal **(B)** | CLA, AGPLv3, App Exception, Commercial licence; F6 consistency check [[D13](decisions.md#d13), [D23](decisions.md#d23)] |
+| Legal **(B)** | CLA, AGPLv3, App Exception, Commercial licence; F6 consistency check [[D13](decisions.md#d13), [D23](decisions.md#d23)]. Drafts for the review are in [legal/](legal/README.md) (4 Dec 2026, not in force) |
 | Gate 3 (open) | BDFL, 3 Dec 2026: `module-gigs` deferred and Gate 3's acceptance test unchanged, so Gate 3 stays open until gigs are built |
 | API gap | No SiloKit API yet for registering people (PERSON/PERSONA) or installing Policy documents; the example's operator setup seeds them directly. Scheduled as adoption track T1.2 ([D38](decisions.md#d38)) |
 | Adoption track ([D38](decisions.md#d38)) | Contracts for T1 (Symfony bundle hand-off, Hub API) and T2 (Paystack adapter, service escrow, payee-allocated provider fees); the MySQL design proposal ([D39](decisions.md#d39)) |
