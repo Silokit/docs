@@ -101,6 +101,7 @@ access. Composer names don't change (`silokit/module-core` …). Applications st
 | `Silokit/module-infrastructure`, `-database`, `-networking`, `-backup`, `-disaster-recovery` | SK-ARCH-13 optional modules, Gate 5 (skeletons, D37) |
 | `Silokit/module-conversation`, `-memory`, `-context`, `-agent`, `-workflow`, `-evidence`, `-configuration` | SK-ARCH-13 optional modules, Application Platform milestone (skeletons, D37) |
 | `Silokit/module-stokvel`, `-clinic`, `-taxi` … | Domain-template modules |
+| `Silokit/symfony-bundle` | Framework integration for Symfony (adoption track T1.1, [D38](../decisions.md#d38)): an adapter over Core's public interfaces; Core never depends on it. Created 4 Dec 2026, not yet published |
 | `Silokit/examples` | Marketplace example |
 
 - **Dependencies:** every module depends at build time only on `module-core-contracts`. Core
