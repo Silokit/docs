@@ -46,6 +46,27 @@ with PHP interfaces in `module-core-contracts` (`Readiness\`, `Domain\DomainConn
 - All 19 were approved and scaffolded as skeleton repositories on 3 Dec 2026
   [[D37](../decisions.md#d37)]; see the [module catalogue](module-catalogue.md). Gates are unchanged.
 
+**Adoption track [[D38](../decisions.md#d38)]**, beside the gates and in parallel with Gate 3, so
+applications that already run their own platform code can adopt SiloKit (FAKA iAction first, D31 C12).
+Gates, their contents and acceptance tests are unchanged; a module built early still counts in its gate.
+Contracts first, general only, no real money. In order:
+- **T1 Integration:** `Silokit/symfony-bundle` (new; Core gains no framework dependency), Hub API for
+  PERSONs, PERSONAs and Policy documents, atomic idempotency completion and Hub-scoped keys, a broker
+  publisher, person-data erasure.
+- **T2 Money, test mode:** Paystack adapter, service escrow, payee-allocated provider fees,
+  service-principal payouts, amount-based Sniffer Dog rules, settlement status and chargeback webhooks,
+  a production `Restorer`, KYC basics (`module-launch`, step 6, brought forward).
+- **T3 General modules:** storage, communications, configuration, observability, cache, conversation,
+  evidence, workflow.
+- **T4 Operations:** `module-deploy` (step 10, brought forward), the Gate 4 and 5 infrastructure
+  modules, module-declared admin pages.
+- **T5 MySQL 8.4** as a second database [[D39](../decisions.md#d39)], proven by the same tests.
+
+Acceptance: a Symfony app in `Silokit/examples`, through the bundle, runs a simulated service sale on
+the Paystack test mode (payment, delivery, hold period, release, fee, payout, and rejection and expiry
+refunds) and passes every Gate 2 financial invariant. Amendment:
+[v12.1.10](https://github.com/Silokit/contracts/blob/main/docs/amendments/v12.1.10-d38-adoption-track.md).
+
 **Placement of v12 repos that aren't in the order [[D9](../decisions.md#d9)]:**
 - CLI: lives in `module-core/bin/silokit` until it's split into `silokit/cli` at Gate 5.
 - Marketplace example: `Silokit/examples` (needed for Foundation v1) [[D27](../decisions.md#d27)].

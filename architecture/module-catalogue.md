@@ -9,7 +9,7 @@ Statuses follow SK-ARCH-13 Appendix B:
 
 `PROPOSED → VERIFIED → APPROVED → SCAFFOLDED → IN DEVELOPMENT → IMPLEMENTED → TESTED/CONFORMANT → APPROVED FOR RELEASE → PRODUCTION-APPROVED`
 
-No module is production-approved. **No real money** anywhere (v12.1.1 §19). Last updated 3 Dec 2026.
+No module is production-approved. **No real money** anywhere (v12.1.1 §19). Last updated 4 Dec 2026.
 
 ## Built or in the locked build order
 
@@ -55,6 +55,19 @@ boundaries, consumers, dependencies, where to start). No functionality is built.
 | `module-networking` | Infrastructure | SCAFFOLDED | 5 | [Silokit/module-networking](https://github.com/Silokit/module-networking) | Networks, firewalls, DNS and certificate integration | Domains (`module-domain`) |
 | `module-cache` | Infrastructure | SCAFFOLDED | 4 | [Silokit/module-cache](https://github.com/Silokit/module-cache) | Cache contracts, classification (unknown = not cacheable), Silo-scoped keys | Any authoritative state |
 | `module-content-delivery` | Infrastructure | SCAFFOLDED | 4 | [Silokit/module-content-delivery](https://github.com/Silokit/module-content-delivery) | CDN and edge delivery, purge, public-only caching | Application content |
+
+## Adoption track (D38)
+
+The [adoption track](repositories.md) builds these ahead of their gates, contracts first; each still
+counts in its gate. Order: T1 integration, T2 money (test mode), T3 general modules, T4 operations,
+T5 MySQL ([D39](../decisions.md#d39)).
+
+| Package | Track item | Status | Repository | Owns | Does not own |
+| --- | --- | --- | --- | --- | --- |
+| `symfony-bundle` | T1.1 | APPROVED, not started | (created when T1.1 starts) | Wiring SiloKit into Symfony: services, the hand-off from the app's authentication to Silo and PERSONA resolution, Messenger as the outbox broker | Any Core logic; Core never depends on Symfony |
+| `module-launch` | T2.8 (step 6, brought forward) | APPROVED, not started | (at T2.8) | KYC basics for payouts | |
+| `module-deploy` | T4.1 (step 10, brought forward) | APPROVED, not started | (at T4.1) | As above | |
+| Storage, communications, configuration, observability, cache, conversation, evidence, workflow | T3 | SCAFFOLDED | As above | As above | |
 
 Commerce depth from SK-ARCH-13 §9 (cart, checkout orchestration, inventory and reservations,
 fulfilment, returns, tax) belongs to `module-ecommerce` and needs contracts before code.

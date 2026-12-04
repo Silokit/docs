@@ -41,7 +41,7 @@ Headers: `Authorization: Bearer`, `X-Silo-Id` (a request, not a trust), `Idempot
 | **Silo DB** (one per Silo + replica; dedicated, shared cluster or shard) | Catalogue, orders, payment intents and transactions, wallets, ledger, escrow, fees, disputes, refunds, payouts, policies, domains, gigs, threats, freezes, idempotency, outbox, Silo audit. Every business table has `silo_id`. |
 | **Platform-owned Silo** | Platform fees, gig fees, bounty and pool **payments**. No inter-Silo transfers in Foundation v1. |
 
-Database: **PostgreSQL only** for Foundation v1; MySQL later [[D2](../decisions.md#d2)]. Migrations only add; destructive
+Database: **PostgreSQL only** for Foundation v1 [[D2](../decisions.md#d2)]; MySQL 8.4 is to be added as a second database, proven by the same tests [[D39](../decisions.md#d39)]. Migrations only add; destructive
 changes go through module-core migration primitives.
 
 ---
