@@ -62,6 +62,9 @@ Contracts first, general only, no real money. In order:
   modules, module-declared admin pages.
 - **T5 MySQL 8.4** as a second database [[D39](../decisions.md#d39)], proven by the same tests.
 
+An adopter's **immediate need goes first** [[D40](../decisions.md#d40)]: a general capability an
+adopting app needs now moves to the front of the track (or is added to it); the adopter builds none of its own.
+
 Acceptance: a Symfony app in `Silokit/examples`, through the bundle, runs a simulated service sale on
 the Paystack test mode (payment, delivery, hold period, release, fee, payout, and rejection and expiry
 refunds) and passes every Gate 2 financial invariant. Amendment:
