@@ -31,7 +31,7 @@
 | **Puppy** | Sniffer Dog dev/staging mode: warns only. |
 | **Real-money gate** | Technical block on live funds until reviews, legal, custody, DR and approval (BDFL, or the installation owner when self-hosted) are complete. |
 | **Service principal** | Scoped non-human identity for jobs, webhooks and agents. |
-| **Silo** | An isolated tenant environment with its own business and financial data. |
+| **Silo** | An isolated tenant environment with its own business and financial data. A shared country Silo may hold several tenants ([D45](decisions.md#d45)). |
 | **Skeleton** | What the SDK gives a new project: everything except the app's own features, UI and logic. |
 | **Sniffer Dog** | The mandatory security capability in `module-security`. |
 | **Wallet** | A balance projected from the Ledger. Never a source of truth. |

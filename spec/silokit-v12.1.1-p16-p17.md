@@ -3,8 +3,9 @@
 > Its status lines predate approval: v12.1.1 P1–P15 are **APPROVED** and the approved text is
 > [silokit-v12.1.1.txt](silokit-v12.1.1.txt). Where this export differs from that text or from later
 > decisions (for example one repository per PHP package by D27, MySQL as a second database by D39), those win.
-> P16 and P17 are **PROPOSED, not approved**. They are under review in amendment
-> [v12.1.14](https://github.com/Silokit/contracts/blob/main/docs/amendments/v12.1.14-p16-p17-multi-country-and-education-PROPOSED.md).
+> P16 and P17 were **approved with changes** on 5 Dec 2026 ([D45](../decisions.md#d45)); the binding text
+> is amendment [v12.1.14](https://github.com/Silokit/contracts/blob/main/docs/amendments/v12.1.14-d45-multi-country-and-education.md),
+> not sections 3.7 and 3.8 below (for example the Silo field is `tenancy`, not `placement`).
 
 # Silo Kit Architecture & SDK Engineering Specification v12.1.1
 
