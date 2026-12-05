@@ -57,7 +57,7 @@ Contracts first, general only, no real money. In order:
   service-principal payouts, amount-based Sniffer Dog rules, settlement status and chargeback webhooks,
   a production `Restorer`, KYC basics (`module-launch`, step 6, brought forward).
 - **T3 General modules:** storage, communications, configuration, observability, cache, conversation,
-  evidence, workflow; translations ([D46](../decisions.md#d46), at the front of the track under D40).
+  evidence, workflow; translations ([D47](../decisions.md#d47), at the front of the track under D40).
 - **T4 Operations:** `module-deploy` (step 10, brought forward), the Gate 4 and 5 infrastructure
   modules, module-declared admin pages.
 - **T5 MySQL 8.4** as a second database [[D39](../decisions.md#d39)], proven by the same tests.
