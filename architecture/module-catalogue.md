@@ -68,6 +68,7 @@ T5 MySQL ([D39](../decisions.md#d39)).
 | `module-launch` | T2.8 (step 6, brought forward) | APPROVED, not started | (at T2.8) | KYC basics for payouts | |
 | `module-deploy` | T4.1 (step 10, brought forward) | APPROVED, not started | (at T4.1) | As above | |
 | Storage, communications, configuration, observability, cache, conversation, evidence, workflow | T3 | SCAFFOLDED | As above | As above | |
+| `module-localization` | Front of the track ([D47](../decisions.md#d47), [D50](../decisions.md#d50)); Gate 4 | APPROVED, not started; contracts written (localization 0.1.0) | (created when its build starts) | Locale resolution, message catalogues and fallback, CLDR formatting, text direction | The application's own text and languages; message templates (D46 C6) |
 
 Commerce depth from SK-ARCH-13 §9 (cart, checkout orchestration, inventory and reservations,
 fulfilment, returns, tax) belongs to `module-ecommerce` and needs contracts before code.
