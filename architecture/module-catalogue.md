@@ -69,7 +69,7 @@ T5 MySQL ([D39](../decisions.md#d39)).
 | `module-deploy` | T4.1 (step 10, brought forward) | APPROVED, not started | (at T4.1) | As above | |
 | Storage, communications, configuration, observability, cache, conversation, evidence, workflow | T3 | SCAFFOLDED | As above | As above | |
 | `module-localization` | Front of the track ([D47](../decisions.md#d47), [D50](../decisions.md#d50)); Gate 4 | APPROVED, not started; contracts written (localization 0.1.0) | (created when its build starts) | Locale resolution, message catalogues and fallback, CLDR formatting, text direction | The application's own text and languages; message templates (D46 C6) |
-| `module-auth` | Front of the track ([D40](../decisions.md#d40), [D52](../decisions.md#d52)) | APPROVED, being built | [Silokit/module-auth](https://github.com/Silokit/module-auth) | Phone sign-in, purpose-bound one-time codes and grants, sessions and refresh rotation, devices and "was it you?", phone-change recovery | Who a PERSON is and what they may do (Core: PERSON, resolver, Policy); delivery (`module-communications`) |
+| `module-auth` | Front of the track ([D40](../decisions.md#d40), [D52](../decisions.md#d52)) | IN DEVELOPMENT (PostgreSQL-tested 11 Dec 2026; repository to be created) | [Silokit/module-auth](https://github.com/Silokit/module-auth) | Phone sign-in, purpose-bound one-time codes and grants, sessions and refresh rotation, devices and "was it you?", phone-change recovery | Who a PERSON is and what they may do (Core: PERSON, resolver, Policy); delivery (`module-communications`) |
 
 Commerce depth from SK-ARCH-13 §9 (cart, checkout orchestration, inventory and reservations,
 fulfilment, returns, tax) belongs to `module-ecommerce` and needs contracts before code.
