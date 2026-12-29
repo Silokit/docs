@@ -64,7 +64,8 @@ T5 MySQL ([D39](../decisions.md#d39)).
 
 | Package | Track item | Status | Repository | Owns | Does not own |
 | --- | --- | --- | --- | --- | --- |
-| `symfony-bundle` | T1.1 | APPROVED, not started | (created when T1.1 starts) | Wiring SiloKit into Symfony: services, the hand-off from the app's authentication to Silo and PERSONA resolution, Messenger as the outbox broker | Any Core logic; Core never depends on Symfony |
+| `symfony-bundle` | T1.1 | IN DEVELOPMENT (agents and the MCP endpoint built 29 Dec 2026, [D73](../decisions.md#d73)) | [Silokit/symfony-bundle](https://github.com/Silokit/symfony-bundle) | Wiring SiloKit into Symfony: services, the hand-off from the app's authentication to Silo and PERSONA resolution, Messenger as the outbox broker | Any Core logic; Core never depends on Symfony |
+| `mcp` | Step 14, brought forward ([D73](../decisions.md#d73) MC2) | IN DEVELOPMENT (built 29 Dec 2026; MCP revision 2026-07-28) | [Silokit/mcp](https://github.com/Silokit/mcp) | The MCP server runtime the bundle mounts: the stateless HTTP transport, header and revision checks, `server/discover`, `tools/list`, `tools/call`, input-schema checks | The tools themselves (the application's handlers); who may call them (the delegation and Policy, D73 MC4) |
 | `module-launch` | T2.8 (step 6, brought forward) | APPROVED, not started | (at T2.8) | KYC basics for payouts | |
 | `module-deploy` | T4.1 (step 10, brought forward) | APPROVED, not started | (at T4.1) | As above | |
 | Storage, communications, configuration, observability, cache, conversation, evidence, workflow | T3 | SCAFFOLDED | As above | As above | |

@@ -17,7 +17,7 @@
 | 11 | `silokit/flutter-sdk` | Unscheduled [[D34](../decisions.md#d34)] |
 | 12 | `silokit/react-sdk` | Unscheduled [D34] |
 | 13 | `silokit/docs` | 5 Ecosystem tooling and Cloud |
-| 14 | `silokit/mcp` | 5 |
+| 14 | `silokit/mcp` (brought forward, [D73](../decisions.md#d73)) | 5 |
 | 15 | `silokit/modules` (+ `silokit/templates` split out) | 5 |
 | 16 | Java, Python, Node and Go SDKs | Unscheduled [D34] |
 | 17 | `silokit/cloud` | 5 |
